@@ -1,6 +1,6 @@
 {
   "name": "socket-session-manager",
-  "module": "index.tsx",
+  "module": "server/nodejs/index.ts",
   "type": "module",
   "devDependencies": {
     "@types/bun": "latest"
